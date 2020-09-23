@@ -1,4 +1,5 @@
-# Leadiro Project by delwynb 🚀
+# A Project for Leadiro
+## Leadiro Project by delwynb 🚀
 
 ### What does it include:
 
@@ -6,6 +7,25 @@
 - Email and Post Code validation APIs
 - Name Cleaning Algorithm API
 - Dealing With Data Search and Get Record API
+
+## Build and Run using Docker
+##### Required Java 13, Maven, Docker
+- Clean build `mvn clean`
+- Build jar `mvn package -DskipTests`
+- Build Image `docker build -t leadiro-project-delwynb .`
+- Run Image as daemon `docker run -d -p 80:8090 leadiro-project-delwynb`
+
+## Swagger UI
+I added Swagger UI for API documentation and to easily visualize and interact with the APIs
+
+##### Running on 8090
+- UI can be accessed on [http://localhost:8090/swagger-ui.html](http://localhost:8090/swagger-ui.html)
+- API Docs [http://localhost:8090/v2/api-docs](http://localhost:8090/v2/api-docs)
+
+##### On Docker
+- or when running in Docker [http://localhost/swagger-ui.html](http://localhost/swagger-ui.html)
+- API Docs [http://localhost/v2/api-docs](http://localhost/v2/api-docs) 
+ 
 
 ## Basic Authentication
 
